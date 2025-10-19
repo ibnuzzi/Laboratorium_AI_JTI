@@ -1,0 +1,59 @@
+
+.content-body {
+    background-color: #ffffff;
+    padding: 25px 30px; 
+    border-radius: 12px; 
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.content-body h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse; 
+    margin-top: 15px;
+    font-size: 0.95em;
+    color: #495057;
+}
+
+table thead tr {
+    background-color: #007bff;
+    color: #ffffff; 
+    text-align: left;
+}
+
+table th {
+    padding: 14px 18px;
+    font-weight: 600; /* Membuat teks header tebal (semi-bold) */
+    text-transform: uppercase; /* Opsi: membuat header kapital */
+    letter-spacing: 0.5px;
+    font-size: 0.85em;
+}
+
+/* Styling untuk sel data (td) */
+table td {
+    padding: 14px 18px;
+    border-bottom: 1px solid #dee2e6; /* Garis pemisah antar baris */
+}
+
+/* Styling untuk baris (tr) */
+table tbody tr {
+    transition: background-color 0.2s ease; /* Animasi hover halus */
+}
+
+/* Efek hover pada baris */
+table tbody tr:hover {
+    background-color: #f1f3f5; /* Warna baris saat kursor di atasnya */
+}
+
+/* Menghilangkan border di baris terakhir */
+table tbody tr:last-of-type {
+    border-bottom: none;
+}

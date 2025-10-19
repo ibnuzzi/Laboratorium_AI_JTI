@@ -1,0 +1,87 @@
+.logo_jti {
+    height: 45px;
+    width: auto; 
+}
+
+.navbar {
+    background-color: #ffffff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 0 20px;
+    position: fixed; 
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000; 
+    height: 70px;
+}
+
+.navbar-container {
+    max-width: 1200px;
+    margin-left: 2%;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center; 
+    height: 100%;
+}
+
+.navbar-brand {
+    font-size: 1.5em;
+    color: #333;
+    text-decoration: none;
+    text-align: center;
+    display: flex; 
+    align-items: center; 
+    gap: 20px;
+}
+
+.navbar-brand strong {
+    color: #007BFF;
+}
+
+.navbar-menu {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar-menu li {
+    margin: 0 15px;
+}
+
+.navbar-menu a {
+    color: #555;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 0;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.navbar-menu a:hover {
+    color: #007BFF;
+}
+
+.navbar-menu a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: #007BFF;
+    transition: width 0.3s ease;
+}
+
+.navbar-menu a:hover::after {
+    width: 100%;
+}
+
+.navbar-icon a {
+    color: #333;
+    transition: color 0.3s ease;
+}
+
+.navbar-icon a:hover {
+    color: #007BFF;
+}
